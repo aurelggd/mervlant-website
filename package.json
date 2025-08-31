@@ -1,0 +1,31 @@
+{
+  "name": "mervlant-website",
+  "version": "1.0.0",
+  "description": "Site web officiel de Merv Lant Apple - Vente de produits Apple au Bénin",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000"
+  },
+  "keywords": [
+    "apple",
+    "iphone",
+    "ipad",
+    "macbook",
+    "benin",
+    "calavi",
+    "ecommerce",
+    "website"
+  ],
+  "author": "Merv Lant Apple",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/mervlant-website.git"
+  },
+  "homepage": "https://YOUR_USERNAME.github.io/mervlant-website/",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/mervlant-website/issues"
+  }
+}

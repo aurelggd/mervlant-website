@@ -1,0 +1,39 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs de code
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dépendances (si vous utilisez npm/yarn plus tard)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.cache/
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+
+# Fichiers sensibles (à décommenter si nécessaire)
+# config.js
+# .env
+
+# Dossiers de build (si vous ajoutez un système de build plus tard)
+dist/
+build/
